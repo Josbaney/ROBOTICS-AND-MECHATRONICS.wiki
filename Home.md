@@ -1,2 +1,2 @@
 Welcome to the ROBOTICA wiki!
-# Fundamentos de Electrónica
+# ROBÓTICA PRACTICA Y EXPERIMENTAL
