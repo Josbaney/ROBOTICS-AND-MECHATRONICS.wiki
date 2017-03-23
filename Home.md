@@ -1,2 +1,2 @@
 Welcome to the ROBOTICA wiki!
-# SISTEMAS DIGITALES## MECHATRONICS### ROBOTS
+# Fundamentos de Electrónica
