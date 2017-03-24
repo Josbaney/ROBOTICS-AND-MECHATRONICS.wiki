@@ -1,4 +1,4 @@
-Welcome to the ROBOTICA wiki!
+Welcome to the ROBOTICS wiki!
 # ROBÓTICA PRÁCTICA Y EXPERIMENTAL
 
 MECHATRONICS AND ROBOTICS 
