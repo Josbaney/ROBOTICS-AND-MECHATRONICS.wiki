@@ -12,4 +12,4 @@ Tomando un enfoque completamente práctico, utilizando kits de robótica de bajo
 
 
 
-#**Bibliografía**
+**# Bibliografía**
