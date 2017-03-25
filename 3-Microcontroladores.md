@@ -13,4 +13,4 @@ Proporcionar una visión general de estos controladores en lugar de explicacione
 De cómo se utilizan en los kits robóticos; El uso específico se explorará más adelante.
 
 
-*Ejercicio 1: Hacer un circuito que encienda el led conectado a D0
+* Ejercicio 1: Hacer un circuito que encienda el led conectado a D0
