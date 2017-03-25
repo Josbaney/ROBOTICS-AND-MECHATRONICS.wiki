@@ -2,7 +2,7 @@
 
 
 ## **Concepto de Microcontrolador**
-Un microcontrolador es un dispositivo electrónico capaz de llevar a cabo procesos lógicos. Estos procesos o acciones son programados en lenguaje ensamblador por el usuario, y son introducidos en este a través de un programador.Los microcontroladores son diseñados para aplicación de control de máquinas, más que para interactuar con humanos. El microcontrolador es en definitiva un circuito integrado que incluye todos los componentes de un computador.
+Un **microcontrolador** es un dispositivo electrónico capaz de llevar a cabo **procesos lógicos**. Estos procesos o acciones son programados en **lenguaje ensamblador** por el usuario, y son introducidos en este a través de un programador.Los microcontroladores son diseñados para aplicación de **control de máquinas**, más que para interactuar con humanos. El microcontrolador es en definitiva un **circuito integrado** que incluye todos los componentes de un **computador**.
 ***
 
 
