@@ -1,5 +1,6 @@
 # **3 Microcontroladores PIC**
 
+![](https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/doc/images/tutorial-fpga-logo.png)
 
 ***
 El PIC es un microcontrolador desarrollado por Microchip,
