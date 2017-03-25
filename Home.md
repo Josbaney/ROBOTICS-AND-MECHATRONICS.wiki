@@ -14,3 +14,11 @@ Tomando un enfoque completamente práctico, utilizando kits de robótica de bajo
 
 # Bibliografía
 *  **"Practical and experimental robotics"** Ferat Sahin and Pushkin Kachroo.2007. Es el libro de referencia de Robótica Práctica y Experimental.
+
+
+## Autor
+[Josbaney Pereira](https://github.com/Josbaney)
+
+## Licencia
+![](https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/doc/images/attribution-share-alike-creative-commons-license.png)  
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
