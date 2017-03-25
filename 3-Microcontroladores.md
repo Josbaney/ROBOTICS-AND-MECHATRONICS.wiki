@@ -11,6 +11,26 @@ El PIC es un microcontrolador desarrollado por Microchip,
 Explore varios tipos de controladores utilizados en kits robóticos. Lo haremos
 Proporcionar una visión general de estos controladores en lugar de explicaciones muy detalladas
 De cómo se utilizan en los kits robóticos; El uso específico se explorará más adelante.
-                       ![ATmega328](/home/josbaney/Documents/ATmega328.png).
+                    
+
+## **Componentes básicos de un microcontrolador**
+
+Un microcontrolador dispone normalmente de los siguientes componentes:
+• Procesador o UCP (Unidad Central de Proceso).
+• Memoria RAM para Contener los datos.
+• Memoria para el programa tipo ROM/PROM/EPROM.
+• Líneas de E/S para comunicarse con el exterior.
+• Diversos módulos para el control de periféricos (temporizadores, Puertas Serie y
+Paralelo,
+CAD:
+Conversores
+Analógico/Digital,
+CDA:
+Conversores
+Digital/Analógico, etc.).
+•
+Generador de impulsos de reloj que sincronizan el funcionamiento de todo el
+sistema.
+
 
 * Ejercicio 1: Hacer un circuito que encienda el led conectado a D0
