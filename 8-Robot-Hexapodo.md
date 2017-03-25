@@ -1,5 +1,5 @@
 8 Robot Hexapodo
-
+![My Unicorn](https://github.com/unicorn.png).
 
 ***
 In this chapter we will study a six-legged robot: the Extreme Hexapod II and
