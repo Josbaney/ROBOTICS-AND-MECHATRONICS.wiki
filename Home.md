@@ -13,4 +13,4 @@ Tomando un enfoque completamente práctico, utilizando kits de robótica de bajo
 
 
 # Bibliografía
-* ### "Practical and experiment robotics"
+* ### "Practical and experimental robotics" Ferat Sahin and Pushkin Kachroo.
