@@ -11,3 +11,6 @@ El PIC es un microcontrolador desarrollado por Microchip,
 Explore varios tipos de controladores utilizados en kits robóticos. Lo haremos
 Proporcionar una visión general de estos controladores en lugar de explicaciones muy detalladas
 De cómo se utilizan en los kits robóticos; El uso específico se explorará más adelante.
+
+
+*Ejercicio 1: Hacer un circuito que encienda el led conectado a D0
