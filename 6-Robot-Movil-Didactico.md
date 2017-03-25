@@ -1,4 +1,4 @@
-6 Robot Movil Didactico
+## **6 Robot Móvil Didáctico**
 
 ***
 In this chapter we will study a differential drive robot kit developed by Chaney
