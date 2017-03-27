@@ -1,4 +1,6 @@
 # **1 Fundamentos de Electrónica y Mecánica** 
+***
+
 ## 1.1 Fundamentos de Electrónica
 ***
 
@@ -8,6 +10,11 @@ Las aplicaciones de ejemplo relacionadas con componentes eléctricos y mecánico
 En la sección de sistemas mecánicos se tratan componentes mecánicos comunes como engranajes, poleas, cadenas, levas, trinquetes y trinquete, cojinetes, accionamientos de cadena. Estos componentes se introducen y se dan ejemplos de aplicaciones relacionadas con la robótica para cada componente.
 ***
 ### **1.1.1 Componentes Electricos.**
+
+
+
+
+
 
 ### **1.1.2 Dispositivos Semiconductores.**
 
