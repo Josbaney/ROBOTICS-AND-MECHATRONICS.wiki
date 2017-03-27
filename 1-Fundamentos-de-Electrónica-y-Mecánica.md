@@ -27,7 +27,3 @@ En la sección de Sistemas mecánicos se analizan componentes mecánicos tales c
 
 # **1.2 Circuitos electrónicos prácticos.**
 
-First Header | Second Header
------------- | -------------
-Content cell 1 | Content cell 2
-Content column 1 | Content column 2
