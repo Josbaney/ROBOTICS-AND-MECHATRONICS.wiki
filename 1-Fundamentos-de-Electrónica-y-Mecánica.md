@@ -25,6 +25,8 @@ En la sección de Sistemas mecánicos se analizan componentes mecánicos tales c
 
 ### **1.1.4 Circuitos de Lógica Secuencial.**
 
+## **Circuitos electrónicos prácticos.**
+
 First Header | Second Header
 ------------ | -------------
 Content cell 1 | Content cell 2
