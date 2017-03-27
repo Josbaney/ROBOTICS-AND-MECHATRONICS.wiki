@@ -23,4 +23,4 @@ sistema.
 * Ejercicio 1: Hacer un circuito que encienda el led conectado a RB0.
 * Ejercicio 2: Hacer un circuito que encienda el led conectado a RB1.
 * Ejercicio 3: Hacer un circuito que encienda el led conectado a RB0 y RB1.
-* Ejercicio 4: Hacer un circuito que encienda el led conectado a RB0 y RB1 tipo Flip Flop.
+* Ejercicio 4: Hacer un circuito que encienda el led conectado a RB0 y RB1(tipo Flip Flop).
