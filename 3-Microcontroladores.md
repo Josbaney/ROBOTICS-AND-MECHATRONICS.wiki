@@ -18,7 +18,7 @@ Paralelo,CAD:Conversores Analógico/Digital, CDA:Conversores Digital/Analógico,
 sistema.
 
 ***
-## **Ejercicios**
+## **Ejercicios:**
 
 * Ejercicio 1: Hacer un circuito que encienda el led conectado a RB0.
 * Ejercicio 2: Hacer un circuito que encienda el led conectado a RB1.
