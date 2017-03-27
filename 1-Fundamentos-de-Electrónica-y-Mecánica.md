@@ -9,11 +9,11 @@ En la sección de sistemas mecánicos se tratan componentes mecánicos comunes c
 ***
 ### **1.1.1 Componentes Electricos.**
 
+### **1.1.2 Dispositivos Semiconductores.**
 
+### **1.1.3 Sistemas Digitales.**
 
-
-
-
+### **1.1.4 Circuitos de Lógica Secuencial.**
 
 First Header | Second Header
 ------------ | -------------
