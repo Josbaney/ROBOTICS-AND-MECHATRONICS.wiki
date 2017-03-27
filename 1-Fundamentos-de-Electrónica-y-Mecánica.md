@@ -7,25 +7,25 @@ En diodos, presentamos diferentes tipos de diodos utilizados principalmente en r
 En la sección de Sistemas mecánicos se analizan componentes mecánicos tales como engranajes, poleas, cadenas, levas, trinquetes y trinquete, rodamientos,  accionamientos de cadena. Estos componentes se introducen y ejemplos de robótica se dan aplicaciones relacionadas para cada componente.
 
 
-## 1.1 Fundamentos de Electrónica
+# 1.1 Fundamentos de Electrónica
 ***
 
 
 ***
-### **1.1.1 Componentes Electricos.**
+# **1.1.1 Componentes Electricos.**
 
 
 
 
 
 
-### **1.1.2 Dispositivos Semiconductores.**
+# **1.1.2 Dispositivos Semiconductores.**
 
-### **1.1.3 Sistemas Digitales.**
+# **1.1.3 Sistemas Digitales.**
 
-### **1.1.4 Circuitos de Lógica Secuencial.**
+# **1.1.4 Circuitos de Lógica Secuencial.**
 
-## **Circuitos electrónicos prácticos.**
+# **Circuitos electrónicos prácticos.**
 
 First Header | Second Header
 ------------ | -------------
