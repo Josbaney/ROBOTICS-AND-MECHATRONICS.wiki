@@ -7,7 +7,7 @@ Welcome to the **"Practical and experimental robotics"** wiki!
 ***
 ## **INTRODUCCIÓN**
 
-Tomando un enfoque completamente práctico, utilizando kits de robótica de bajo costo y fácilmente disponibles, **Robótica Práctica y Experimental** proporciona una exploración detallada de la construcción, la teoría y los experimentos para diferentes tipos de robots. Con temas que van desde robots básicos basados ​​en **microcontroladores**, el texto contiene **experimentos de laboratorio**, ejemplos con soluciones, y estudio de casos.
+Tomando un enfoque completamente práctico, utilizando kits de robótica de bajo costo y fácilmente disponibles, **Robótica Práctica y Experimental** proporciona una exploración detallada de la construcción, la teoría y los experimentos para diferentes tipos de robots. Con temas que van desde robots básicos,hasta basados ​​en **microcontroladores**, el texto contiene **experimentos de laboratorio**, ejemplos con soluciones, y estudio de casos.
 
 
 
