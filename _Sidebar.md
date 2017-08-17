@@ -1,4 +1,4 @@
-[[Inicio|Home]] ([[EN|Home_EN]])  
+[[Inicio|Home]] 
 
 ## Capítulos
-1 [[ Fundamentos de Electrónica y Mecánica|Capítulo 1: 1 Fundamentos de Electrónica y Mecánica]] ([[EN|Chapter 1: Fundamentals Electronic]])  
+ Fundamentos de Electrónica y Mecánica|Capítulo 1: 
