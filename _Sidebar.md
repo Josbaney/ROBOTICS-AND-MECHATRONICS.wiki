@@ -1,4 +1,4 @@
 [[Inicio|Home]] 
 
 ## Capítulos
- [[¡Hola mundo! |Capítulo 1: ¡Hola mundo! Setbit]] 
+1 [[¡Hola mundo! |Capítulo 1: ¡Hola mundo! Setbit]] 
