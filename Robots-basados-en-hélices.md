@@ -1,1 +1,0 @@
-## Robots basados en hélices
