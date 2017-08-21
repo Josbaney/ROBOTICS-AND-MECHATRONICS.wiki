@@ -6,4 +6,4 @@
 
 2 [[Fundamentos de Mecánica y Mecanismos|Capítulo 2:Fundamentos de Mecánica y Mecanismos]]
 
-3 [[Microcontroladores|Capítulo 3:Microcontroladores]]
+3 [[Microcontroladores|Capítulo 3: Microcontroladores]]
