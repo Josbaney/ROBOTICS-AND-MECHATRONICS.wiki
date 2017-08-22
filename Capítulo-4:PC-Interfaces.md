@@ -22,4 +22,15 @@ robot. This is discussed below.
 | [12 x Turnigy TGY-1269HV Titanium](http://www.hobbyking.com/hobbyking/store/__19920__Turnigy_8482_TGY_1269HV_Titanium_HV_BB_DS_MG_Servo_21kg_0_16sec_57g.html?strSearch=1269) | Turnigy 1269HV Digital Titanium Gear Servo 21kg / 0.16sec / 57g. |
 | [Carbon Fiber Square Tube 750x10mm](http://www.hobbyking.com/hobbyking/store/__26194__Carbon_Fiber_Square_Tube_750x10mm_UK_Warehouse_.html) | Carbon Fiber Square Tube 750x10mm. |
 
+
+```verilog
+//-- Fichero setbit.v
+module setbit(output A);
+wire A;
+    
+assign A = 1;
+    
+endmodule
+```
+
 :octocat: 
