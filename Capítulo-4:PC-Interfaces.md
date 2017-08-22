@@ -34,8 +34,9 @@ endmodule
 ```
 <img src="https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/ICESTICK/T01-setbit/images/T01-setbit-iCEstick.png" width="500" align="center">
 
-## Pinout de la Icestick
-![](https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/doc/images/icestick_pinout.png)
+
+<img src="https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/ICESTICK/T00-Intro/images/checkpoint-charlie.png" 
+width="300" align="center">
 
 
 
