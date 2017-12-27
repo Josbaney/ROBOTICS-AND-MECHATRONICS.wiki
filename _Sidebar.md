@@ -12,5 +12,5 @@
 
 5 [[Brazo Robótico|Capítulo 5:Brazo Robótico]]
 
-
+6 [[Robot Móvil Didáctico|Capítulo 6:Robot Móvil Didáctico]]
 
