@@ -11,6 +11,23 @@ En la sección de Sistemas mecánicos se analizan componentes mecánicos tales c
 
 # 1.1 Fundamentos de Electrónica
 ***
-
+En esta sección, exploramos componentes eléctricos, dispositivos semiconductores, Amplificadores Operacionales(OPAMP) y sus aplicaciones, y componentes de sistemas digitales. Hay algunos libros muy buenos que cubren análisis de circuitos eléctricos. También hay algunos buenos libros a nuestro alcance de Robótica.
 ***
 # **1.1.1 Componentes Electricos.**
+
+Las resistencias, los condensadores y los inductores son componentes eléctricos básicos utilizados en
+circuitos electrónicos. Algunos de los componentes eléctricos y sus símbolos son dado en la Figura 1.1.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
