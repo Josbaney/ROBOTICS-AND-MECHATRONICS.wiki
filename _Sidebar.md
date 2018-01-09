@@ -18,3 +18,5 @@
 
 8 [[Robot Exapodo|Capítulo 8:Robot Exapodo]]
 
+9 [[Robots Bipedo|Capítulo 9:Robots Bipedos]]
+
