@@ -16,5 +16,5 @@
 
 7 [[Robot de tracción a las cuatro ruedas|Capítulo 7:Robot de tracción a las cuatro ruedas]]
 
-8 [[RobotExapodo|Capítulo 8:RobotExapodo]]
+8 [[Robot Exapodo|Capítulo 8:Robot Exapodo]]
 
