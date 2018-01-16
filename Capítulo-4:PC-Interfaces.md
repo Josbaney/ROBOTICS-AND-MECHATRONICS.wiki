@@ -39,6 +39,6 @@ endmodule
 width="300" align="center">
 
 
-[![Click to see the youtube video](http://img.youtube.com/vi/36yny_7dFH4/0.jpg)](https://www.youtube.com/watch?v=BzUHAYvVQl0)
+[![Click to see the youtube video](https://github.com/Josbaney/ROBOTICS-AND-MECHATRONICS/blob/master/ELECTRONICA/HARDWARE/COMPONENTES/IMAGES/NanoBot.jpg)](https://www.youtube.com/watch?v=BzUHAYvVQl0)
 
 :octocat: 
