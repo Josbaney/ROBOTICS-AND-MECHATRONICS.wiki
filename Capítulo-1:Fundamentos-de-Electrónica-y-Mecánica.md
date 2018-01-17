@@ -21,7 +21,20 @@ circuitos electrónicos. Algunos de los componentes eléctricos y sus símbolos 
 <img src="https://github.com/Josbaney/ROBOTICS-AND-MECHATRONICS/blob/master/ELECTRONICA/HARDWARE/COMPONENTES/IMAGES/simbolos1.png" 
 width="600" align="center">
 
-
+value of the resistor is often changed by a user by turning a knob or a dial.
+There are some special resistors designed to change in resistance when heated.
+They are called Thermistors and are used in temperature measuring circuits.
+The same idea is also used to design pressure sensors where a membrane
+is designed to be a resistor. The membrane resistance changes when it is
+deformed by the pressure in a chamber.
+Resistors generate heat and have a wattage rating relating the power level
+they can handle. The higher the wattage rating the more heat they can dis-
+sipate. There are standard wattage ratings such as 1/8, 1/4, 1/2, 1, more
+watts. In addition to the value and wattage, each resistor has a tolerance
+regarding their resistance. Standard resistors have 10-20% tolerance but spe-
+cial resistors can have tolerances around 1%. Depending on the application,
+the proper tolerance rate is chosen. These properties are often marked on the
+resistors using a color code. Sometimes, they are written on the resistor.
 
 
 
