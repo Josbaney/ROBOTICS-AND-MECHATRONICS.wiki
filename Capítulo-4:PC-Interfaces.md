@@ -14,6 +14,14 @@ parallel port or a USB port or a serial port. Serial ports are getting obsolete,
 so we will not discuss those in detail. In order to develop interface, we need
 to know how the parallel port works and how we can use it to connect to the
 robot. This is discussed below.
+# **FTDI**
+El adaptador de USB a serie Pololu es una unidad pequeña que facilita la conexión de un proyecto de microcontrolador a una PC. Puede conectar el adaptador directamente a un microcontrolador sin un convertidor de nivel RS-232 a TTL. Es compatible con USB 2.0 y funcionará con sus programas existentes que interactúan con un puerto serie.
+
+<img src="https://github.com/Josbaney/ROBOTICS-AND-MECHATRONICS/blob/master/ELECTRONICA/HARDWARE/COMPONENTES/IMAGES/USB01A.gif" 
+width="300" align="center">
+
+
+
 # **TABLA**
 | Hardware  | Description |
 | ------------- | ------------- |
