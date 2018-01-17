@@ -36,7 +36,35 @@ cial resistors can have tolerances around 1%. Depending on the application,
 the proper tolerance rate is chosen. These properties are often marked on the
 resistors using a color code. Sometimes, they are written on the resistor.
 
-
+1.1.1.1.1 **Resistor Color Code and Standard Resistor Values** Fixed
+value resistors are color coded to indicate their value and tolerance. Some have
+their value written on them. There are three color coding systems: a 4 Band
+code, a 5 Band code, and 6 Band code.
+The standard color coding method for resistors has 10 colors to represent
+numbers from 0 to 9: black, brown, red, orange, yellow, green, blue, purple,
+grey, and white. The first two bands always represent the significant digits
+on a 4 band resistor. On a 5 and 6 band, the significant digits are the first
+three bands. The third band is the multiplier or decade which is multiplied
+by the resulting value of the significant digit color bands. For example, if the
+first two bands are brown (1) and orange (3) and the third band is red (2),
+this means 10 2 or 100. Then, this gives a value of 13 × 100, or 1300 Ohms.
+For the decade band, the gold and silver colors are used to divide by a
+power of 10 and 100 respectively, allowing for values below 10 Ohms. The
+tolerance of the resistor is represented by the next band. Four colors are used
+for the tolerance band: brown (+/-1%), red (+/-2%), gold (+/-5%), and
+silver (+/-10%). For example, if the tolerance band is silver, the true value
+of the resistor can be 10% more or less than 1300 Ohms. Thus, the actual
+value of the resistor can be from 1170 to 1430 Ohms. The sixth band on a
+6 band resistor reveals the temperature coefficient of the resistor, measured
+parts per million per degree Centigrade (PPM/C). Seven colors are used for
+the temperature coefficient: white (1), purple (5), blue (10), orange (15),
+yellow (25), red (50), and brown (100). The most popular color is brown (100
+PPM/C) and will work for normal temperature conditions. The other colors
+are used for temperature critical applications. Table 1.1 represents all the
+colors and their meaning depending on their location on resistors.
+Figure 1.2 is a 6 band resistor with 27 KOhms, 10% tolerance, and the
+temperature coefficient of 50 PPM/C.
+Since the sizes of the electronic components are shrinking or changing in
 
 
 
