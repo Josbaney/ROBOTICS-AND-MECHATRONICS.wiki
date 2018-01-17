@@ -18,6 +18,9 @@ En esta sección, exploramos componentes eléctricos, dispositivos semiconductor
 Las resistencias, los condensadores y los inductores son componentes eléctricos básicos utilizados en
 circuitos electrónicos. Algunos de los componentes eléctricos y sus símbolos son dado en la Figura 1.1.
 
+<img src="https://github.com/Josbaney/ROBOTICS-AND-MECHATRONICS/blob/master/ELECTRONICA/HARDWARE/COMPONENTES/IMAGES/simbolos1.png" 
+width="300" align="center">
+
 
 
 
