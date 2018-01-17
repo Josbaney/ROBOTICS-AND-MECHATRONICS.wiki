@@ -66,6 +66,7 @@ Figure 1.2 is a 6 band resistor with 27 KOhms, 10% tolerance, and the
 temperature coefficient of 50 PPM/C.
 Since the sizes of the electronic components are shrinking or changing in
 
+#**TABLE 1.1**
 
 
 
