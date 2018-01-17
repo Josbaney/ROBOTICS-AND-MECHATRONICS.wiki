@@ -32,7 +32,9 @@ width="300" align="center">
 
 # **CODIGO**
 
-```#include "msp430g2553.h"
+```
+
+#include "msp430g2553.h"
 void main()
 {
   WDTCTL =  WDTPW + WDTHOLD;    // Stop the Watchdog
