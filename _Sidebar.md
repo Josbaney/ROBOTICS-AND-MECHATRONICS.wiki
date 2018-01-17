@@ -12,7 +12,7 @@
 
 5 [[Brazo Robótico|Capítulo 5:Brazo Robótico]]
 
-6 [[Robot Móvil Didáctico|Capítulo 6:Robot Móvil Didáctico]]
+6 [[Robot Accionamiento Diferencial|Capítulo 6:Robot Accionamiento Diferencial]]
 
 7 [[Robot de tracción a las cuatro ruedas|Capítulo 7:Robot de tracción a las cuatro ruedas]]
 
