@@ -68,6 +68,8 @@ Since the sizes of the electronic components are shrinking or changing in
 
 #**TABLE 1.1**
 
+<img src="https://github.com/Josbaney/ROBOTICS-AND-MECHATRONICS/blob/master/ELECTRONICA/HARDWARE/COMPONENTES/IMAGES/resistor-color-chart.jpg" 
+width="600" align="center">
 
 
 
